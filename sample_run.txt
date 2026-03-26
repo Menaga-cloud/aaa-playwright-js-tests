@@ -1,0 +1,7 @@
+Sample local run (truncated)
+
+> npm test
+
+Running 4 tests, 2 passed, 0 failed, 2 skipped
+
+See artifacts/ for failure screenshots and Playwright report.
